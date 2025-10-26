@@ -1,6 +1,4 @@
-data class NoteArchive(
+data class NoteArchive (
     val title: String,
     val notes: MutableList<Note>
-) {
-
-}
+)

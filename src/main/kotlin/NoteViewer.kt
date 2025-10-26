@@ -1,9 +1,9 @@
 import java.util.Scanner
 
 class NoteViewer(
-    val note: Note
+    private val note: Note
 ) {
-    val scanner: Scanner = Scanner(System.`in`)
+    private val scanner: Scanner = Scanner(System.`in`)
 
     fun start() {
         println("Название заметки: ")
